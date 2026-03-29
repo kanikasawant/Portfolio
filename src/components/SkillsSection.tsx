@@ -1,15 +1,15 @@
 const skillCategories = [
   {
     title: "Frontend",
-    skills: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Vue.js"],
+    skills: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Html/Css" , ],
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Python", "PostgreSQL", "REST APIs", "GraphQL"],
+    skills: ["Node.js", "Python", "MongoDB", "REST APIs", "Flask" , "SQLite"],
   },
   {
     title: "Tools & DevOps",
-    skills: ["Git", "Docker", "AWS", "CI/CD", "Figma"],
+    skills: ["Git", "GitHub", "Figma" , "DB Browser for SQLite" , "Browser DevTools"],
   },
 ];
 

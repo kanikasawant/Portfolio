@@ -2,22 +2,33 @@ import { ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard.",
-    tags: ["React", "Node.js", "PostgreSQL"],
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop",
+    title: "Waste-On-Wheels (WOW)",
+    description: "WOW (Waste on Wheels) is a smart waste management system that uses AI, IoT, and a mobile app for efficient waste collection and recycling. It connects users with recyclers and promotes sustainable practices through rewards and data-driven insights.",
+    tags: ["React", "Node.js", "Python"],
+    image: "https://images.unsplash.com/photo-1635691315495-ff39debe5764?q=80&w=1926&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    github:"https://github.com/kanikasawant/Waste-On-Wheels",
+    
   },
   {
-    title: "Task Management App",
-    description: "Collaborative project management tool with drag-and-drop boards, real-time updates, and team features.",
-    tags: ["TypeScript", "Next.js", "Prisma"],
-    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop",
+    title: "Employee Management App",
+    description: "Employee Management System is a Python app using Tkinter and SQLite to manage employee data, attendance, and performance.It helps add, delete, and track employee records in an organized way.",
+    tags: ["Python", "Tkinter", "SQLite"],
+    image: "https://plus.unsplash.com/premium_photo-1661414415246-3e502e2fb241?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    github:"https://github.com/kanikasawant/Employee_Mang",
   },
   {
-    title: "Analytics Dashboard",
-    description: "Interactive data visualization dashboard with custom charts, filters, and export capabilities.",
-    tags: ["React", "D3.js", "Python"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+    title: "NourishNet",
+    description: "Developed NourishNet, a platform aimed at reducing food waste by connecting donors with those in need while promoting efficient food distribution. It also provides intelligent recommendations to help users make better nutritional choices and improve overall food accessibility.",
+    tags: ["React", "Node.js", "Express.js" , "MongoDB","FastAPI"],
+    image: "https://plus.unsplash.com/premium_photo-1683141173692-aba4763bce41?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    github:"https://github.com/kanikasawant/nourishnet-frontend",
+  },
+   {
+    title: "BudgetMate - Finance Tracker",
+    description: "A simple Personal Finance Tracker that helps users record income and expenses, manage transactions, and track spending.It also provides basic analysis through charts to help users understand and control their finances better.",
+    tags: ["Python", "Tkinter", "SQLite" , "Matplolib"],
+    image: "https://plus.unsplash.com/premium_photo-1661611270994-637a2a80a309?q=80&w=1194&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    github:"https://github.com/kanikasawant/Finance-Tracker",
   },
 ];
 
@@ -54,8 +65,8 @@ const ProjectsSection = () => {
                   ))}
                 </div>
                 <div className="flex gap-4">
-                  <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                    <Github size={16} /> Code
+                <a href={project.github} target="_blank" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
+                  <Github size={16} /> Code
                   </a>
                   <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                     <ExternalLink size={16} /> Live Demo

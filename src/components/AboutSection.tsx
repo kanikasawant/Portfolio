@@ -18,6 +18,7 @@ const AboutSection = () => {
         <div className="grid md:grid-cols-2 gap-16 items-start">
           <div>
             <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+              Code . Create . Elevate . 
               I'm a developer who loves building beautiful, functional web applications. 
               With a focus on modern technologies and best practices, I create solutions 
               that are both elegant and performant.
