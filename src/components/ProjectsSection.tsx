@@ -16,19 +16,21 @@ const projects = [
     image: "https://plus.unsplash.com/premium_photo-1661414415246-3e502e2fb241?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     github:"https://github.com/kanikasawant/Employee_Mang",
   },
-  {
-    title: "NourishNet",
-    description: "Developed NourishNet, a platform aimed at reducing food waste by connecting donors with those in need while promoting efficient food distribution. It also provides intelligent recommendations to help users make better nutritional choices and improve overall food accessibility.",
-    tags: ["React", "Node.js", "Express.js" , "MongoDB","FastAPI"],
-    image: "https://plus.unsplash.com/premium_photo-1683141173692-aba4763bce41?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    github:"https://github.com/kanikasawant/nourishnet-frontend",
-  },
+
    {
     title: "BudgetMate - Finance Tracker",
     description: "A simple Personal Finance Tracker that helps users record income and expenses, manage transactions, and track spending.It also provides basic analysis through charts to help users understand and control their finances better.",
     tags: ["Python", "Tkinter", "SQLite" , "Matplolib"],
     image: "https://plus.unsplash.com/premium_photo-1661611270994-637a2a80a309?q=80&w=1194&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     github:"https://github.com/kanikasawant/Finance-Tracker",
+  },
+    {
+    title: "NourishNet - FoodWaste reduction system (on going project)",
+    description: "Developed NourishNet, a platform aimed at reducing food waste by connecting donors with those in need while promoting efficient food distribution. It also provides intelligent recommendations to help users make better nutritional choices and improve overall food accessibility.",
+    tags: ["React", "Node.js", "Express.js" , "MongoDB","FastAPI"],
+    image: "https://plus.unsplash.com/premium_photo-1683141173692-aba4763bce41?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    github:"https://github.com/kanikasawant/nourishnet-frontend",
+    live: "https://nourishnet-frontend.vercel.app"
   },
 ];
 
@@ -68,9 +70,16 @@ const ProjectsSection = () => {
                 <a href={project.github} target="_blank" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
                   <Github size={16} /> Code
                   </a>
-                  <a href="#" className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors">
-                    <ExternalLink size={16} /> Live Demo
-                  </a>
+  {project.live && (
+    <a 
+      href={project.live} 
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+    >
+      <ExternalLink size={16} /> Live Demo
+    </a>
+  )}
                 </div>
               </div>
             </div>
